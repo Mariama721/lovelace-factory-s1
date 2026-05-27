@@ -1,0 +1,191 @@
+/* =========================================
+   EXERCICE 2 — Mise en page avec CSS
+   Lovelace Factory
+========================================= */
+
+
+/* -----------------------------------------
+   1. RESET ET BASE
+----------------------------------------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+  line-height: 1.6;
+}
+
+
+/* -----------------------------------------
+   2. HEADER ET NAVIGATION
+----------------------------------------- */
+header {
+  background: #1e1e2f;
+  color: white;
+  padding: 20px;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+/* -----------------------------------------
+   3. SECTION HERO
+----------------------------------------- */
+.hero {
+  text-align: center;
+  background: #4a4aff;
+  color: white;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero .accroche {
+  font-size: 1.3rem;
+  opacity: 0.9;
+}
+
+
+/* -----------------------------------------
+   4. BOUTON PRINCIPAL
+----------------------------------------- */
+.bouton-principal {
+  display: inline-block;
+  background: #ff6b00;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.bouton-principal:hover {
+  background: #e55f00;
+}
+
+
+/* -----------------------------------------
+   5. SECTION FONCTIONNALITÉS
+----------------------------------------- */
+.fonctionnalites {
+  padding: 50px 20px;
+}
+
+.fonctionnalites h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.liste-features {
+  list-style: none;
+}
+
+.liste-features li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.liste-features li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #4a4aff;
+}
+
+
+/* -----------------------------------------
+   6. SECTION ÉQUIPE
+----------------------------------------- */
+.equipe {
+  background: #e9e9ff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.equipe img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+
+/* -----------------------------------------
+   7. FORMULAIRE DE CONTACT
+----------------------------------------- */
+.contact {
+  padding: 50px 20px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: auto;
+  gap: 15px;
+}
+
+.contact label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.contact textarea {
+  min-height: 120px;
+}
+
+.contact button {
+  background: #4a4aff;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #3a3ad6;
+}
+
+
+/* -----------------------------------------
+   8. FOOTER
+----------------------------------------- */
+footer {
+  background: #1e1e2f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
